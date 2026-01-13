@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5CE9E8C5-FA03-E1D9-B10A-1D72E7900602" name="RESERVA">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 21:50:48 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="numero_reserva" id="4EDEFE0B-0C5B-C166-6E4B-B1BCCAA14999">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 21:55:52 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_reserva" id="A667B800-699E-88E0-69FE-E8184B376A9D">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 21:55:59 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_viaje" id="3F308EBF-920D-FA33-24A8-10607EE89DA6">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 21:56:05 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="13C4136B-9365-D543-3380-94B7CFCD5C94">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 22:11:00 UTC</createdTime>
+<generatorID>513A144D-5606-DDA6-BABB-317A25BBD30D</generatorID>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<referedAttribute>1195DF78-FFE5-CFAA-E0A6-8D578F601544</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_vuelo" id="22BA81FA-F0E8-A50B-0BD7-3BA4D230263D">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 22:11:34 UTC</createdTime>
+<generatorID>69E3E044-EA65-FB0E-FDC3-B390299CB11D</generatorID>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<referedAttribute>22FDD499-8EFB-3B0C-1B5D-7A82CD2F3EC8</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="5A20821E-803E-DCAD-5DEB-F0D016197A0E">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 22:11:45 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_documento" id="AE276260-36CE-EBDC-7C2F-8D77F76DBE3D">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 23:00:13 UTC</createdTime>
+<generatorID>017F0B15-7D6A-149D-DF00-30A23AE30717</generatorID>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<referedAttribute>DC71D8C0-B35B-EB2D-3A85-CC273856160B</referedAttribute>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7536837B-08EE-80C1-5506-6BA45A989ABF" name="RESRVA PK">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 21:57:45 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4EDEFE0B-0C5B-C166-6E4B-B1BCCAA14999</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

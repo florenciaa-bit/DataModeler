@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_7" directorySegmentName="seg_0" id="513A144D-5606-DDA6-BABB-317A25BBD30D">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 22:10:52 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<engineerTo>
+<item key="F9F90B10-2F84-5821-C770-80D9538B4F25" value="true"/>
+</engineerTo>
+<sourcePk>74F441AD-56B2-5431-574D-28C900172F07</sourcePk>
+<targetPk>74F441AD-56B2-5431-574D-28C900172F07</targetPk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B874193E-A058-546C-719B-0743EA465618</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5CE9E8C5-FA03-E1D9-B10A-1D72E7900602</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="7407038B-4570-9733-F25B-DBD9C98799F4">
+<createdBy>mfbse</createdBy>
+<createdTime>2026-01-12 21:28:49 UTC</createdTime>
+<ownerDesignName>formativaS1</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>
